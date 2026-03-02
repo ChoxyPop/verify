@@ -1,0 +1,33 @@
+# Dependencias
+node_modules/
+
+# Salida de compilación (Build)
+dist/
+chunks/
+_astro/
+
+# Archivos de caché de Astro y herramientas
+.astro/
+.cache/
+.vercel/
+.netlify/
+
+# Variables de entorno (Seguridad: Nunca las subas)
+.env
+.env.production
+.env*.local
+
+# Logs de error de NPM/Bun/Yarn
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Archivos del Sistema (macOS / Windows)
+.DS_Store
+Thumbs.db
+
+# Configuración de editores (Opcional, pero recomendado)
+.vscode/
+.idea/
+*.swp
